@@ -1,0 +1,128 @@
+{"timestamp": "2026-02-06T11:47:07.143998", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 175.4, "pid": 5808, "name": "MsMpEng.exe"}}
+{"timestamp": "2026-02-06T11:47:12.464324", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 105.1, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:47:16.205756", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 148.3, "pid": 5808, "name": "MsMpEng.exe"}}
+{"timestamp": "2026-02-06T11:47:20.082706", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 116.2, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:47:21.508415", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 104.4, "pid": 3636, "name": "MemCompression"}}
+{"timestamp": "2026-02-06T11:47:25.705732", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 98.4, "pid": 34120, "name": "Code.exe"}}
+{"timestamp": "2026-02-06T11:47:27.881378", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 99.2, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:47:35.693478", "event": "FILE_TAMPERING", "details": {"path": "./secure_assets\\saurabh1.cpp"}}
+{"timestamp": "2026-02-06T11:47:35.714767", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 101.0, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:47:35.733735", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 107.7, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:47:40.819102", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 104.6, "pid": 25768, "name": "Code.exe"}}
+{"timestamp": "2026-02-06T11:47:43.048059", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 111.4, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:47:49.213010", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 174.9, "pid": 25768, "name": "Code.exe"}}
+{"timestamp": "2026-02-06T11:47:51.375754", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 141.9, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:47:52.714311", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 97.5, "pid": 3636, "name": "MemCompression"}}
+{"timestamp": "2026-02-06T11:47:58.128891", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 189.6, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:47:58.155216", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 98.4, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:47:59.426189", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 94.4, "pid": 3636, "name": "MemCompression"}}
+{"timestamp": "2026-02-06T11:48:04.562900", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 377.4, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:48:10.872757", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 344.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:48:10.940879", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 98.8, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:48:15.376845", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 111.2, "pid": 13600, "name": "chrome.exe"}}
+{"timestamp": "2026-02-06T11:48:17.845228", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 307.6, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:48:24.668501", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 421.3, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:48:31.493126", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 408.5, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:48:38.393955", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 368.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:48:42.147422", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 102.2, "pid": 13600, "name": "chrome.exe"}}
+{"timestamp": "2026-02-06T11:48:44.909520", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 397.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:48:48.961022", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 172.0, "pid": 13600, "name": "chrome.exe"}}
+{"timestamp": "2026-02-06T11:48:51.353271", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 293.9, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:48:56.772020", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 305.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:48:58.486622", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 93.8, "pid": 5808, "name": "MsMpEng.exe"}}
+{"timestamp": "2026-02-06T11:49:01.580962", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 390.6, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:49:03.575070", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 90.1, "pid": 5808, "name": "MsMpEng.exe"}}
+{"timestamp": "2026-02-06T11:49:06.706362", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 350.3, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:49:08.514566", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 90.9, "pid": 5808, "name": "MsMpEng.exe"}}
+{"timestamp": "2026-02-06T11:49:11.677069", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 391.8, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:49:16.996668", "event": "FILE_TAMPERING", "details": {"path": "./secure_assets\\hii.cpp"}}
+{"timestamp": "2026-02-06T11:49:17.015904", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 417.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:49:22.098367", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 463.7, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:49:27.744485", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 312.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:49:34.524131", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 241.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:49:34.556546", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 94.9, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:49:41.066797", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 404.8, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:49:46.058747", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 297.5, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:49:51.011124", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 427.7, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:49:56.170841", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 406.4, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:50:03.132744", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 356.7, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:50:09.539542", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 311.0, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:50:14.856123", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 371.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:50:19.614020", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 478.8, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:50:26.235526", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 184.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:50:33.226693", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 274.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:50:41.953476", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 169.0, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:50:47.824228", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 236.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:50:47.850193", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 108.2, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:50:49.261640", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 93.5, "pid": 3636, "name": "MemCompression"}}
+{"timestamp": "2026-02-06T11:50:54.037904", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 232.4, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:50:54.060568", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 90.7, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:51:07.126137", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 398.9, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:51:12.523945", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 368.7, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:51:15.557245", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 90.1, "pid": 17940, "name": "com.docker.backend.exe"}}
+{"timestamp": "2026-02-06T11:51:17.784970", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 312.8, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:51:23.935304", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 187.8, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:51:23.956188", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 103.8, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:51:27.485524", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 178.0, "pid": 13600, "name": "chrome.exe"}}
+{"timestamp": "2026-02-06T11:51:30.129433", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 169.1, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:51:35.473099", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 164.7, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:51:35.492352", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 121.9, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:51:41.099830", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 159.6, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:51:46.772556", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 166.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:51:46.803984", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 121.4, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:51:51.838437", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 296.6, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:51:57.363928", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 482.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:02.421739", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 420.6, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:07.712729", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 465.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:12.978347", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 511.8, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:18.349867", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 463.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:23.421970", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 388.0, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:26.386483", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 97.6, "pid": 17940, "name": "com.docker.backend.exe"}}
+{"timestamp": "2026-02-06T11:52:28.584544", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 327.5, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:33.517521", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 457.9, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:38.790268", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 341.3, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:38.815868", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 94.4, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:52:43.926513", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 533.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:49.093090", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 562.8, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:52:54.202356", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 519.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:53:00.639014", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 389.4, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:53:07.759775", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 396.7, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:53:14.652378", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 370.5, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:53:21.728945", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 306.0, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:53:30.005777", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 282.7, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:53:34.588927", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 93.7, "pid": 17940, "name": "com.docker.backend.exe"}}
+{"timestamp": "2026-02-06T11:53:36.988806", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 356.6, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:53:44.456989", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 453.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:53:51.521057", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 441.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:53:58.501299", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 412.6, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:54:05.666427", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 493.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:54:13.535700", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 267.9, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:54:20.686766", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 488.8, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:54:27.650196", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 492.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:54:34.444925", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 499.5, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:54:41.558430", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 476.7, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:54:48.017415", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 302.9, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:54:48.075384", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 102.2, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:54:53.115357", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 126.7, "pid": 13600, "name": "chrome.exe"}}
+{"timestamp": "2026-02-06T11:54:55.741928", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 148.7, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:54:55.775952", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 119.2, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:55:02.646741", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 383.9, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:55:09.409502", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 398.6, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:55:16.268064", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 377.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:55:20.088980", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 141.3, "pid": 13600, "name": "chrome.exe"}}
+{"timestamp": "2026-02-06T11:55:22.673990", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 364.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:55:26.596836", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 136.8, "pid": 13600, "name": "chrome.exe"}}
+{"timestamp": "2026-02-06T11:55:29.172405", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 283.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:55:35.380000", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 207.3, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:55:35.421959", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 105.5, "pid": 4, "name": "System"}}
+{"timestamp": "2026-02-06T11:55:41.052050", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 404.1, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:55:46.398358", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 461.4, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:55:49.197564", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 97.2, "pid": 17940, "name": "com.docker.backend.exe"}}
+{"timestamp": "2026-02-06T11:55:51.400947", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 428.7, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:55:56.628890", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 524.8, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:56:01.590224", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 601.0, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:56:06.251816", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 615.4, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:56:10.694563", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 555.2, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:56:16.312074", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 385.8, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:56:22.375998", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 292.3, "pid": 0, "name": "System Idle Process"}}
+{"timestamp": "2026-02-06T11:56:27.485276", "event": "SUSPICIOUS_RESOURCE_USAGE", "details": {"cpu_percent": 383.2, "pid": 0, "name": "System Idle Process"}}
